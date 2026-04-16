@@ -1,0 +1,3 @@
+[submodule "generic-microservice-tester"]
+	path = generic-microservice-tester
+	url = git@github.com:ZamponiMarco/generic-microservice-tester.git
